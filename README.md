@@ -1,7 +1,8 @@
 ## Hey. I'm Trey A. I am a(n)...
 
 - Christian (God first at the center of my life)
-- Soon-to-be Author (Coming 2026...?)
+- Soon-to-be Author (Coming 2027...?)
+
 - Tech (mostly software and troubleshooting)
 - Voice Actor (in progress; securing the licensing rights)
 
